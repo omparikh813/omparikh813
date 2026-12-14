@@ -1,6 +1,6 @@
 # Om Parikh
 
-Computer Science student at **UC Irvine** (B.S., 2028) with a focus on cybersecurity. 4.0 GPA, Dean's Honor List.
+Computer Science student at **UC Irvine** (B.S., 2029) with a focus on cybersecurity. 4.0 GPA, Dean's Honor List.
 
 Coursework: Cybersecurity, Machine Learning and Data-Mining, Human Computer Interaction, Forensic Science.
 
